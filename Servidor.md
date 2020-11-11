@@ -12,7 +12,7 @@ Historias de usuario requeridas:
 import socket
 import mysql.connector
 
-###Esta sección crea la comuncación del socket
+### Esta sección crea la comuncación del socket
 # Create a TCP/IP socket
 sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 # Bind the socket to the port
