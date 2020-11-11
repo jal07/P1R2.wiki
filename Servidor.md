@@ -4,7 +4,7 @@ Este wiki le permitirá conocer detalladamente el funcionamiento y estructua del
 ***
 
 # Historias de usuario requeridas:
-* Sw-001 Creación de un código capaz de mantener la comunicación por medio de sockets para la parte que escucha y atiende.
+* SW-001 Creación de un código capaz de mantener la comunicación por medio de sockets para la parte que escucha y atiende.
 * SW-002 El servidor tiene la capacidad de cargar y trasmitir la DB
 * SW-003 El servidor llena las tablas con la secciones activas escaneadas desde el cliente
 
@@ -12,8 +12,8 @@ Este wiki le permitirá conocer detalladamente el funcionamiento y estructua del
 
 # Análisis del código
 ### Se realizan la importaciones requeridas
-import socket
-import mysql.connector
+* import socket
+* import mysql.connector
 
 ### Esta sección crea la comuncación del socket
 #Create a TCP/IP socket
